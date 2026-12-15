@@ -1,5 +1,7 @@
 # 🖐️ AI Hand Gesture Control
 
+![AI Hand Gesture Control](cover.jpeg)
+
 A real-time computer vision project that allows users to
 control five LEDs using hand gestures, without physical contact.
 
