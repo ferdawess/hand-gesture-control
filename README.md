@@ -104,6 +104,20 @@ Real-time LED control using hand gestures.
 
 ![Project Demonstration](hand-gesture-demo.gif)
 
+## 📸 Real Prototype & Results
+
+The prototype was successfully tested with zero to five open fingers.
+
+| 0 Fingers | 1 Finger | 2 Fingers |
+|:---:|:---:|:---:|
+| ![](gesture-0.jpeg) | ![](gesture-1.jpeg) | ![](gesture-2.jpeg) |
+| 0 LEDs ON | 1 LED ON | 2 LEDs ON |
+
+| 3 Fingers | 4 Fingers | 5 Fingers |
+|:---:|:---:|:---:|
+| ![](gesture-3.jpeg) | ![](gesture-4.jpeg) | ![](gesture-5.jpeg) |
+| 3 LEDs ON | 4 LEDs ON | 5 LEDs ON |
+
 ## 📚 Skills Developed
 
 - Python programming
