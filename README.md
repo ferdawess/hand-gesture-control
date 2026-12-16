@@ -98,9 +98,11 @@ and its corresponding LED.
 - 1 = ON
 - 0 = OFF
 
-## 📷 Project Demonstration
+## 🎬 Live Demonstration
 
-Photos and demonstration video coming soon.
+Real-time LED control using hand gestures.
+
+![Project Demonstration](hand-gesture-demo.gif)
 
 ## 📚 Skills Developed
 
